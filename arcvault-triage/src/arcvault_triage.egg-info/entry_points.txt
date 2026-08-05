@@ -1,0 +1,2 @@
+[console_scripts]
+arcvault = arcvault.cli:main

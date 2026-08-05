@@ -1,0 +1,50 @@
+{
+  "fixture_key": "9a5ff3e28f9021b96971924632b9470291b5b97f7ed6315952567cce61a1466b",
+  "recorded_at": "2026-08-05T19:03:55Z",
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "2026-02-triage-v1",
+  "source_id": "msg-003",
+  "body": "We were charged $1,240 on invoice INV-2026-0417 but our contract rate is $980 per month. This is the second month in a row the amount has been wrong. Can you explain the difference and issue a credit for the overage? Our finance team needs this resolved before they close the books on the 15th.",
+  "response": {
+    "category": "Billing Issue",
+    "priority_signal": "High",
+    "confidence": 0.95,
+    "category_rationale": "Asks for an explanation of a charge discrepancy and requests a credit, which is a dispute over an amount, separating it from Technical Question.",
+    "core_issue": "Customer is being charged more than their contract rate and needs the discrepancy resolved.",
+    "entities": [
+      {
+        "type": "invoice_number",
+        "value": "INV-2026-0417",
+        "evidence": "We were charged $1,240 on invoice INV-2026-0417"
+      },
+      {
+        "type": "amount",
+        "value": "1240",
+        "evidence": "We were charged $1,240"
+      },
+      {
+        "type": "amount",
+        "value": "980",
+        "evidence": "our contract rate is $980 per month"
+      }
+    ],
+    "urgency": {
+      "level": "High",
+      "blast_radius": "single_user",
+      "business_impact": "Customer's finance team cannot close the books without resolving the billing discrepancy.",
+      "time_sensitivity": "ongoing",
+      "evidence": [
+        "Our finance team needs this resolved before they close the books on the 15th",
+        "This is the second month in a row the amount has been wrong"
+      ]
+    },
+    "monetary": {
+      "disputed_amount": null,
+      "expected_amount": 980,
+      "charged_amount": 1240,
+      "currency": "USD"
+    },
+    "summary": "Customer reports being charged $1,240 on invoice INV-2026-0417, which exceeds their contract rate of $980 per month. They request an explanation for the difference and a credit for the overage, as their finance team needs this resolved before closing the books on the 15th.",
+    "secondary_category": null
+  }
+}

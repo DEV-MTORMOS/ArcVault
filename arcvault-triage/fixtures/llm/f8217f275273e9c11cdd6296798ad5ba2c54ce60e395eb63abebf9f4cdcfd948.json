@@ -1,0 +1,50 @@
+{
+  "fixture_key": "f8217f275273e9c11cdd6296798ad5ba2c54ce60e395eb63abebf9f4cdcfd948",
+  "recorded_at": "2026-08-05T19:03:51Z",
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "2026-02-triage-v1",
+  "source_id": "msg-001",
+  "body": "Hi, I tried logging in this morning and keep getting a 403 error on the login page. This started after your update last Tuesday. I've cleared my cache and tried a different browser, same thing. My account is arcvault.io/user/jsmith. Can someone take a look? I can't get any work done.",
+  "response": {
+    "category": "Bug Report",
+    "priority_signal": "High",
+    "confidence": 0.92,
+    "category_rationale": "The customer reports a specific error code and a recent change that correlates with the start of the issue, which separates it from Technical Question.",
+    "core_issue": "Customer is unable to log in due to a 403 error that started after the update last Tuesday.",
+    "entities": [
+      {
+        "type": "account_id",
+        "value": "arcvault.io/user/jsmith",
+        "evidence": "My account is arcvault.io/user/jsmith"
+      },
+      {
+        "type": "error_code",
+        "value": "403",
+        "evidence": "keep getting a 403 error on the login page"
+      },
+      {
+        "type": "product_area",
+        "value": "login page",
+        "evidence": "keep getting a 403 error on the login page"
+      }
+    ],
+    "urgency": {
+      "level": "Medium",
+      "blast_radius": "single_user",
+      "business_impact": "Customer cannot log in and is unable to work.",
+      "time_sensitivity": "immediate",
+      "evidence": [
+        "I've cleared my cache and tried a different browser, same thing",
+        "I can't get any work done"
+      ]
+    },
+    "monetary": {
+      "disputed_amount": null,
+      "expected_amount": null,
+      "charged_amount": null,
+      "currency": null
+    },
+    "summary": "The customer on account arcvault.io/user/jsmith is experiencing a 403 error when trying to log in, which started after the update last Tuesday. They have tried clearing their cache and using a different browser but the issue persists. They are currently unable to work due to this issue.",
+    "secondary_category": null
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "msg-001",
+  "source": "Email",
+  "received_at": "2026-02-10T09:14:00Z",
+  "body": "Hi, I tried logging in this morning and keep getting a 403 error on the login page. This started after your update last Tuesday. I've cleared my cache and tried a different browser, same thing. My account is arcvault.io/user/jsmith. Can someone take a look? I can't get any work done."
+}

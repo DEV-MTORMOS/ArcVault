@@ -1,0 +1,33 @@
+{
+  "fixture_key": "4e52893faa97786005efd8346e6fb42e72b3f7836c17e762302b1e7a990ddc85",
+  "recorded_at": "2026-08-05T19:03:53Z",
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "2026-02-triage-v1",
+  "source_id": "msg-002",
+  "body": "It would be really useful if we could bulk export our audit logs. Right now the only way to get them out is one page at a time in the admin UI, which is painful when our compliance team asks for a full quarter. A CSV download for a date range, or an API endpoint we could page through, would save us hours every month. Not urgent, but it comes up every audit cycle.",
+  "response": {
+    "category": "Feature Request",
+    "priority_signal": "Low",
+    "confidence": 0.92,
+    "category_rationale": "Asks for a new capability that does not exist today, which separates it from Technical Question.",
+    "core_issue": "Customer wants to bulk export audit logs, currently only possible one page at a time, to improve compliance reporting efficiency.",
+    "entities": [],
+    "urgency": {
+      "level": "Low",
+      "blast_radius": "single_user",
+      "business_impact": "Customer compliance team is inefficiently spending hours every month to manually export audit logs.",
+      "time_sensitivity": "none",
+      "evidence": [
+        "Not urgent, but it comes up every audit cycle"
+      ]
+    },
+    "monetary": {
+      "disputed_amount": null,
+      "expected_amount": null,
+      "charged_amount": null,
+      "currency": null
+    },
+    "summary": "Customer requests a bulk export feature for audit logs, currently only exportable one page at a time, to improve efficiency for their compliance team. They suggest a CSV download for a date range or an API endpoint as potential solutions.",
+    "secondary_category": null
+  }
+}

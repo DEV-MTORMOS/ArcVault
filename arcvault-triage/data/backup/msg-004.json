@@ -1,0 +1,6 @@
+{
+  "id": "msg-004",
+  "source": "Email",
+  "received_at": "2026-02-10T15:20:00Z",
+  "body": "We're evaluating ArcVault for our team of about 200 and we standardise on Okta for SSO. Does ArcVault support SAML single sign-on with Okta today, and is SCIM user provisioning available? We'd also want to know whether group-based permissions can be mapped from Okta. We need to make a decision by the end of the quarter, so an answer this week would help."
+}

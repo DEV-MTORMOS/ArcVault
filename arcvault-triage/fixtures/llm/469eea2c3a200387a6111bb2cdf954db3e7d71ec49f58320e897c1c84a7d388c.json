@@ -1,0 +1,50 @@
+{
+  "fixture_key": "469eea2c3a200387a6111bb2cdf954db3e7d71ec49f58320e897c1c84a7d388c",
+  "recorded_at": "2026-08-05T19:03:56Z",
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "2026-02-triage-v1",
+  "source_id": "msg-004",
+  "body": "We're evaluating ArcVault for our team of about 200 and we standardise on Okta for SSO. Does ArcVault support SAML single sign-on with Okta today, and is SCIM user provisioning available? We'd also want to know whether group-based permissions can be mapped from Okta. We need to make a decision by the end of the quarter, so an answer this week would help.",
+  "response": {
+    "category": "Technical Question",
+    "priority_signal": "Medium",
+    "confidence": 0.92,
+    "category_rationale": "Asks whether SAML single sign-on with Okta and SCIM user provisioning are available today, which separates it from Feature Request.",
+    "core_issue": "Customer evaluating ArcVault needs to know if it supports SAML single sign-on with Okta, SCIM user provisioning, and group-based permissions mapping.",
+    "entities": [
+      {
+        "type": "integration",
+        "value": "Okta",
+        "evidence": "we standardise on Okta for SSO"
+      },
+      {
+        "type": "other",
+        "value": "SAML",
+        "evidence": "SAML single sign-on with Okta"
+      },
+      {
+        "type": "other",
+        "value": "SCIM",
+        "evidence": "SCIM user provisioning"
+      }
+    ],
+    "urgency": {
+      "level": "Medium",
+      "blast_radius": "single_user",
+      "business_impact": "Customer cannot make a decision on using ArcVault without this information.",
+      "time_sensitivity": "ongoing",
+      "evidence": [
+        "We need to make a decision by the end of the quarter",
+        "an answer this week would help"
+      ]
+    },
+    "monetary": {
+      "disputed_amount": null,
+      "expected_amount": null,
+      "charged_amount": null,
+      "currency": null
+    },
+    "summary": "Customer evaluating ArcVault for a team of 200 needs to know if it supports SAML single sign-on with Okta, SCIM user provisioning, and group-based permissions mapping from Okta. They require this information to make a decision by the end of the quarter.",
+    "secondary_category": "Feature Request"
+  }
+}

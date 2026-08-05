@@ -1,0 +1,35 @@
+{
+  "fixture_key": "4057f0cd58e57fb10d2bea479bf14c98045a4d5a9d163e612e780e247e6d2f39",
+  "recorded_at": "2026-08-05T19:04:06Z",
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "2026-02-triage-v1",
+  "source_id": "msg-005",
+  "body": "Our main dashboard stopped loading about twenty minutes ago. It just spins and then shows a blank page. Multiple users affected on our side - I've had four people from the ops team message me about it and nobody can pull up their reports. We rely on this for our morning handover. Please let us know what's happening.",
+  "response": {
+    "category": "Incident/Outage",
+    "priority_signal": "High",
+    "confidence": 0.92,
+    "category_rationale": "Describes a live failure affecting multiple users, which separates it from Bug Report.",
+    "core_issue": "The main dashboard is not loading for multiple users, preventing them from accessing their reports.",
+    "entities": [],
+    "urgency": {
+      "level": "High",
+      "blast_radius": "multiple_users",
+      "business_impact": "Multiple users cannot access their reports, which is critical for the morning handover.",
+      "time_sensitivity": "immediate",
+      "evidence": [
+        "Multiple users affected on our side",
+        "nobody can pull up their reports",
+        "We rely on this for our morning handover"
+      ]
+    },
+    "monetary": {
+      "disputed_amount": null,
+      "expected_amount": null,
+      "charged_amount": null,
+      "currency": null
+    },
+    "summary": "The main dashboard has stopped loading for multiple users on the ops team, preventing them from accessing their reports, which is critical for their morning handover. No specific error codes or timestamps were provided beyond the issue starting twenty minutes ago.",
+    "secondary_category": null
+  }
+}

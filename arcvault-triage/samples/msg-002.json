@@ -1,0 +1,6 @@
+{
+  "id": "msg-002",
+  "source": "Web Form",
+  "received_at": "2026-02-10T11:02:00Z",
+  "body": "It would be really useful if we could bulk export our audit logs. Right now the only way to get them out is one page at a time in the admin UI, which is painful when our compliance team asks for a full quarter. A CSV download for a date range, or an API endpoint we could page through, would save us hours every month. Not urgent, but it comes up every audit cycle."
+}
