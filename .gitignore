@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Runtime state: the filesystem is the state machine, but it is not source.
+data/inbox/*
+data/processing/*
+data/backup/*
+data/failed/*
+data/output/*
+!data/**/.gitkeep

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arcvault-triage"
+version = "1.0.0"
+description = "AI intake and triage pipeline for unstructured customer messages"
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=0.11",
+    "pydantic>=2.7",
+    "watchdog>=4.0",
+    "python-dotenv>=1.0",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+arcvault = "arcvault.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
